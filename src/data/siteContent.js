@@ -36,7 +36,7 @@ export const SERVICES = [
     glow: 'rgba(185, 28, 28, 0.25)',
     image: '/images/panelen/a.jpg',
     summary:
-      'Het zwart en oud maken van nieuw lood door middel van zuur — een intensief ambacht dat lang niet alle ateliers uitvoeren.',
+      'Het zwart en oud maken van nieuw lood door middel van zuur. Een intensief ambacht dat lang niet alle ateliers uitvoeren.',
     details: [
       'Geeft nieuw lood direct de warme, nostalgische donkergrijze uitstraling van authentiek oud lood.',
       'Essentieel bij plaatsing in dubbel glas, omdat natuurlijke verkleuring daar niet plaatsvindt.',

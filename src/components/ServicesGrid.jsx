@@ -39,7 +39,7 @@ export default function ServicesGrid() {
                 <div className="service-card__media">
                   <img
                     src={service.image}
-                    alt={`${service.title} — Atelier De Horizon`}
+                    alt={`${service.title}, Atelier De Horizon`}
                     loading="lazy"
                   />
                 </div>

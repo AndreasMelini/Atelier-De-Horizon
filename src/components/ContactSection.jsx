@@ -62,7 +62,7 @@ export default function ContactSection() {
                   <strong className="contact-item__val">
                     {SITE_INFO.address}, {SITE_INFO.postalCity}
                   </strong>
-                  <span className="contact-item__sub">Wijk Tuindorp — Utrecht</span>
+                  <span className="contact-item__sub">Wijk Tuindorp, Utrecht</span>
                 </div>
               </div>
 

@@ -30,7 +30,7 @@ export default function CraftStory() {
                 <h3>Waarom glas in lood ramen?</h3>
                 <p>
                   Een groot deel van de woonhuizen die gebouwd zijn voor de Tweede Wereldoorlog zijn
-                  voorzien van glas in lood — met name in bovenlichten, voordeuren, schuifdeuren en
+                  voorzien van glas in lood, met name in bovenlichten, voordeuren, schuifdeuren en
                   kamerdeuren. Deze originele details bepalen de ziel én de waarde van uw woning.
                 </p>
               </div>
@@ -70,7 +70,7 @@ export default function CraftStory() {
           <div className="glass-lab lead-frame">
             <div className="glass-lab__header">
               <Sparkles size={17} />
-              <span>Het Glas — Interactieve Vergelijking</span>
+              <span>Het Glas: Interactieve Vergelijking</span>
             </div>
 
             <div className="glass-lab__tabs" role="tablist">
@@ -132,8 +132,8 @@ export default function CraftStory() {
                   <h4>Levendig licht, luchtbelletjes &amp; tientallen kleuren</h4>
                   <p>
                     Dit glas is aan één zijde licht gebobbeld, wel lichtdoorlatend maar niet
-                    doorzichtig. Omdat het nog steeds op ambachtelijke wijze wordt mondgeblazen — met
-                    kleine luchtbelletjes, streepjes en subtiele onregelmatigheden — heeft nieuw
+                    doorzichtig. Omdat het nog steeds op ambachtelijke wijze wordt mondgeblazen, met
+                    kleine luchtbelletjes, streepjes en subtiele onregelmatigheden, heeft nieuw
                     kathedraalglas exact dezelfde unieke uitstraling als het originele oude glas.
                   </p>
                 </>

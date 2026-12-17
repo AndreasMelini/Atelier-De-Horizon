@@ -32,7 +32,7 @@ export default function DoubleGlazingLab() {
               <p>
                 Nieuwe of opnieuw gezette panelen hebben glimmende solderingen en nieuw, lichtgrijs
                 lood. Buiten wordt lood door vocht, wind en lucht vanzelf donkergrijs en nostalgisch.{' '}
-                <strong>In dubbel glas vindt deze natuurlijke verkleuring niet plaats</strong> — het
+                <strong>In dubbel glas vindt deze natuurlijke verkleuring niet plaats</strong>. Het
                 lood blijft daar altijd als nieuw glimmen, tenzij wij het vooraf voor u{' '}
                 <strong>patineren</strong> (met zuur oud maken).
               </p>

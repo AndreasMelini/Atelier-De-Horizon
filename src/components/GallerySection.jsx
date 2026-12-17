@@ -23,7 +23,7 @@ export default function GallerySection() {
             Een greep uit ons <em>atelierwerk</em>
           </h2>
           <p className="section-lead">
-            Originele panelen uit de galerij van Atelier De Horizon — van fijne rozetten tot strakke
+            Originele panelen uit de galerij van Atelier De Horizon, van fijne rozetten tot strakke
             bovenlichten voor vooroorlogse Utrechtse woningen.
           </p>
         </div>
@@ -57,7 +57,7 @@ export default function GallerySection() {
                   {!isBroken ? (
                     <img
                       src={panel.src}
-                      alt={`${panel.title} — Glas in Lood Atelier De Horizon`}
+                      alt={`${panel.title}, Glas in Lood Atelier De Horizon`}
                       loading="lazy"
                       onError={() => setBrokenIds((prev) => ({ ...prev, [panel.id]: true }))}
                     />
