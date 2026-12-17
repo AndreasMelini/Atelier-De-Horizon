@@ -1437,3 +1437,209 @@ a.contact-item:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------------- Telefoon: compacter ---------------- */
+@media (max-width: 620px) {
+  .hero {
+    min-height: 100svh;
+    padding: 5rem 0 2rem;
+  }
+
+  .hero__content {
+    padding-top: 0;
+  }
+
+  .arch-line--h,
+  .arch-line--v,
+  .arch-line-node,
+  .hero__scroll-mouse {
+    display: none;
+  }
+
+  .hero__title {
+    font-size: clamp(2.3rem, 11vw, 2.9rem);
+  }
+
+  .hero__subtitle {
+    margin: 0.85rem 0 1.25rem;
+    font-size: 0.93rem;
+    line-height: 1.55;
+  }
+
+  .hero__cta-row {
+    flex-direction: column;
+    align-self: stretch;
+    gap: 0.6rem;
+  }
+
+  .hero__cta-row .btn {
+    justify-content: center;
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .hero__heritage {
+    margin-top: 1.25rem;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .hero__heritage-num {
+    font-size: 1.5rem;
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .section-lead,
+  .contact-info__lead,
+  .double-copy__p {
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .story-grid,
+  .double-grid,
+  .contact-grid {
+    gap: 1.5rem;
+  }
+
+  .story-cards,
+  .services-grid {
+    gap: 0.75rem;
+  }
+
+  .story-card {
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+
+  .story-card__icon,
+  .contact-item__icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .story-card p {
+    font-size: 0.85rem;
+  }
+
+  .glass-lab,
+  .patina-sim,
+  .contact-form-card {
+    padding: 1.1rem;
+  }
+
+  .glass-lab__preview {
+    height: 140px;
+  }
+
+  /* Diensten: kleine foto naast de titel, tekst over de volle breedte */
+  .service-card {
+    grid-template-columns: 72px 1fr;
+    gap: 0.75rem 0.85rem;
+    padding: 1rem;
+  }
+
+  .service-card__body {
+    display: contents;
+  }
+
+  .service-card__media {
+    max-width: none;
+  }
+
+  .service-card__head {
+    margin: 0;
+    align-self: center;
+  }
+
+  .service-card__title {
+    font-size: 1.2rem;
+  }
+
+  .service-card__lead-dot {
+    display: none;
+  }
+
+  .service-card__summary,
+  .service-card__list {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+
+  /* Galerij: filters op één swipebare rij, twee panelen naast elkaar */
+  .gallery-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+    scrollbar-width: none;
+  }
+
+  .filter-pill {
+    flex-shrink: 0;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+
+  .gallery-card__media {
+    aspect-ratio: 1 / 1;
+  }
+
+  .gallery-card__body {
+    padding: 0.55rem 0.65rem 0.7rem;
+  }
+
+  .gallery-card__cat {
+    font-size: 0.62rem;
+  }
+
+  .gallery-card__title {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.2;
+  }
+
+  .gallery-card__desc {
+    display: none;
+  }
+
+  .contact-item {
+    gap: 0.75rem;
+    padding: 0.7rem 0.85rem;
+  }
+
+  .contact-item__val {
+    font-size: 0.92rem;
+    overflow-wrap: anywhere;
+  }
+
+  /* 16px voorkomt dat iOS inzoomt bij het aantikken van een veld */
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    font-size: 1rem;
+  }
+
+  .footer {
+    padding: 1.5rem 0;
+  }
+}
